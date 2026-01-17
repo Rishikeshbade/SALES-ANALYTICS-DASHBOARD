@@ -1,0 +1,28 @@
+-- insert data 
+INSERT INTO customers (customer_id, customer_name, region) VALUES (1, 'Reliance Retail', 'West');
+INSERT INTO customers (customer_id, customer_name, region) VALUES (2, 'Tata Traders', 'North');
+INSERT INTO customers (customer_id, customer_name, region) VALUES (3, 'Adani Supplies', 'West');
+INSERT INTO customers (customer_id, customer_name, region) VALUES (4, 'Birla Enterprises', 'South');
+INSERT INTO customers (customer_id, customer_name, region) VALUES (5, 'Mahindra Stores', 'East');
+INSERT INTO customers (customer_id, customer_name, region) VALUES (6, 'Godrej Distributors', 'South');
+INSERT INTO customers (customer_id, customer_name, region) VALUES (7, 'ITC Wholesale','North');
+INSERT INTO customers (customer_id, customer_name, region) VALUES (8, 'Flipkart Wholesale','South');
+INSERT INTO customers (customer_id, customer_name, region) VALUES (9, 'Amazon Business','West');
+INSERT INTO customers (customer_id, customer_name, region) VALUES (10, 'DMart Suppliers','West');
+INSERT INTO customers (customer_id, customer_name, region) VALUES (11, 'Big Bazaar Traders','North');
+INSERT INTO customers (customer_id, customer_name, region) VALUES (12, 'Spencer Retail','East');
+INERT  INTO customers (customer_id, customer_name, region)VALUES (13, 'Metro Cash & Carry','South');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (14, 'Reliance Smart','North');
+INSERT INTO customers (customer_id, customer_name, region)VVALUES (15, 'Vishal Mega Mart','East');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (16, 'Future Group Stores','West');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (17, 'More Supermarket','South');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (18, 'Star Bazaar','North');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (19, 'Udaan Wholesale','West');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (20, 'JioMart Distribution','South');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (21, 'Ratnadeep Retail','South');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (22, 'Easyday Club','North');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (23, 'Heritage Foods','South');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (24, 'Reliance Fresh','West');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (25, 'Nature’s Basket','West');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (26, 'Nilgiris Retail','South');
+INSERT INTO customers (customer_id, customer_name, region)VALUES (27, 'HyperCity Retail','North');
